@@ -1,6 +1,6 @@
 NOTE: For the initial launch, the Unreal plugin has a name of DiscordPartnerSDK but this name will be changing to DiscordSocialSDK in a future version. This will probably require a refactor.
 
-SDK Version: 1.10.19337
+SDK Version: 1.11.24259
 
 1. Make a manual backup of the entire mod
 
@@ -14,7 +14,7 @@ SDK Version: 1.10.19337
 
 6. Regenerate project files
 
-7. Edit line `35` of DiscordParterSDK.cpp to change the plugin base directory to that of the mod:
+7. Edit line `43` of DiscordParterSDK.cpp to change the plugin base directory to that of the mod:
 
 	`FString BaseDir = IPluginManager::Get().FindPlugin("FG_DiscordRP")->GetBaseDir();`
 

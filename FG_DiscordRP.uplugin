@@ -1,8 +1,8 @@
 {
 	"FileVersion": 3,
-	"Version": 2,
-	"VersionName": "2.4.0",
-	"SemVersion": "2.4.0",
+	"Version": 3,
+	"VersionName": "3.0.0",
+	"SemVersion": "3.0.0",
 	"FriendlyName": "Discord Rich Presence",
 	"Description": "A Discord Rich Presence implementation for Satisfactory.",
 	"Category": "Modding",
@@ -30,12 +30,12 @@
 	"Plugins": [
 		{
 			"Name": "SML",
-			"SemVersion": "^3.12.0",
+			"SemVersion": "^3.12.1",
 			"Enabled": true
 		}
 	],
 	"AcceptsAnyRemoteVersion": true,
-	"GameVersion": ">=502094",
+	"GameVersion": ">=520140",
 	"RequiredOnRemote": false,
 	"BuiltInInitialFeatureState": "Active"
 }
